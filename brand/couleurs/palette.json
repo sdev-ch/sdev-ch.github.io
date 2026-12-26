@@ -1,0 +1,42 @@
+{
+  "ion": {
+    "background": "#090B10",
+    "stops": [
+      "#59F5CD"
+    ]
+  },
+  "cobalt": {
+    "background": "#F6F8FF",
+    "stops": [
+      "#2945EF"
+    ]
+  },
+  "pulse": {
+    "background": "#160F23",
+    "stops": [
+      "#FF799C"
+    ]
+  },
+  "acide": {
+    "background": "#14170E",
+    "stops": [
+      "#C0FC58"
+    ]
+  },
+  "aurore": {
+    "background": "#080B18",
+    "stops": [
+      "#61FFE2",
+      "#90A6FF",
+      "#E6AAFF"
+    ]
+  },
+  "solaire": {
+    "background": "#180D13",
+    "stops": [
+      "#FFE389",
+      "#FF8970",
+      "#FF71BD"
+    ]
+  }
+}

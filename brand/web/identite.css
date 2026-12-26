@@ -1,0 +1,8 @@
+:root {
+  --sdev-encre: #060709;
+  --sdev-nuit: #090b10;
+  --sdev-ivoire: #faf7f0;
+  --sdev-argent: #c5c8d0;
+  --sdev-texte: system-ui, sans-serif;
+  --sdev-code: ui-monospace, monospace;
+}

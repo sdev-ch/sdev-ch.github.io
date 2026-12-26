@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="990" viewBox="0 0 1200 990"><title>SDΞV · Couleurs</title><g transform="translate(0 0)"><rect width="600" height="330" fill="#090B10"/><g transform="translate(96 86) scale(.48)">
+<g fill="#59F5CD" fill-rule="evenodd">
+<path id="ion-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="ion-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="ion-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="ion-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#59F5CD" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">ION   /   #59F5CD</text></g><g transform="translate(600 0)"><rect width="600" height="330" fill="#F6F8FF"/><g transform="translate(96 86) scale(.48)">
+<g fill="#2945EF" fill-rule="evenodd">
+<path id="cobalt-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="cobalt-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="cobalt-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="cobalt-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#2945EF" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">COBALT   /   #2945EF</text></g><g transform="translate(0 330)"><rect width="600" height="330" fill="#160F23"/><g transform="translate(96 86) scale(.48)">
+<g fill="#FF799C" fill-rule="evenodd">
+<path id="pulse-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="pulse-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="pulse-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="pulse-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#FF799C" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">PULSE   /   #FF799C</text></g><g transform="translate(600 330)"><rect width="600" height="330" fill="#14170E"/><g transform="translate(96 86) scale(.48)">
+<g fill="#C0FC58" fill-rule="evenodd">
+<path id="acide-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="acide-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="acide-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="acide-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#C0FC58" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">ACIDE   /   #C0FC58</text></g><g transform="translate(0 660)"><rect width="600" height="330" fill="#080B18"/><g transform="translate(96 86) scale(.48)">
+<defs><linearGradient id="aurore" gradientUnits="userSpaceOnUse" x1="25" x2="823" y1="30" y2="230"><stop offset="0.0" stop-color="#61FFE2"/><stop offset="0.5" stop-color="#90A6FF"/><stop offset="1.0" stop-color="#E6AAFF"/></linearGradient></defs><g fill="url(#aurore)" fill-rule="evenodd">
+<path id="aurore-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="aurore-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="aurore-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="aurore-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#61FFE2" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">AURORE   /   #61FFE2  #90A6FF  #E6AAFF</text></g><g transform="translate(600 660)"><rect width="600" height="330" fill="#180D13"/><g transform="translate(96 86) scale(.48)">
+<defs><linearGradient id="solaire" gradientUnits="userSpaceOnUse" x1="25" x2="823" y1="30" y2="230"><stop offset="0.0" stop-color="#FFE389"/><stop offset="0.5" stop-color="#FF8970"/><stop offset="1.0" stop-color="#FF71BD"/></linearGradient></defs><g fill="url(#solaire)" fill-rule="evenodd">
+<path id="solaire-S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
+<path id="solaire-D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
+<path id="solaire-Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
+<path id="solaire-V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
+</g></g><text fill="#FFE389" font-family="monospace" font-size="17" x="300" y="271" text-anchor="middle">SOLAIRE   /   #FFE389  #FF8970  #FF71BD</text></g></svg>
