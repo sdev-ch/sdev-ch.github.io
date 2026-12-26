@@ -1,88 +1,12 @@
 <!doctype html>
 <html lang="fr">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#060709">
-<title>SDΞV — Dépôt GitHub officiel de sdev.ch</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Cpath stroke='white' stroke-width='4' d='M5 7H27M8 16H24M5 25H27'/%3E%3C/svg%3E">
-<style>
-body{margin:0;background:#060709;color:#faf7f0;font:15px system-ui;display:grid;place-items:center;min-height:100vh;min-height:100svh}
-#orbit{position:fixed;width: min(120vw,160vh);height:auto;pointer-events:none;overflow:visible}
-main{filter:drop-shadow(0 0 9px #060709);position:relative;text-align:center}
-h1{margin:auto;width:min(44vw,55vh,620px)}
-h1 svg{display:block;width:100%}
-a{display:inline-flex;align-items:center;gap:.7em;min-height:44px;color:#c5c8d0;text-decoration:none;letter-spacing:.02em;font-size:clamp(13px,1.25vw,20px)}
-a svg{width:1em;transition:transform .3s}
-a:hover,a:focus-visible{color:white}
-a:hover svg{transform:translate(3px,-3px)}
-@media(max-aspect-ratio:1/1){#orbit{width:192vw;transform:rotate(-70deg)}h1{width:63vw}}
-</style>
-<svg id="orbit" viewBox="-600 -400 1200 800" aria-hidden="true">
-<defs><linearGradient id="silk" x2=".8" y2="1">
-<stop stop-color="#344059"/><stop offset=".28" stop-color="#e0eeff"/>
-<stop offset=".5" stop-color="#495774"/><stop offset=".8" stop-color="#d5def3"/><stop offset="1" stop-color="#495478"/>
-</linearGradient></defs>
-<g fill="none" stroke="url(#silk)" stroke-width=".72" stroke-opacity=".62" id="threads"></g>
-</svg>
-<main>
-<h1>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" role="img" aria-label="SDΞV">
-<title>SDΞV</title>
-<g fill="#faf7f0" fill-rule="evenodd">
-<path id="S" d="M198 88H155C151 69 137 61 112 61C88 61 76 69 76 83C76 98 92 102 127 110C178 121 202 135 202 171C202 211 168 234 115 234C61 234 29 211 25 168H69C73 190 89 200 117 200C143 200 158 192 158 176C158 161 143 156 106 148C59 138 33 125 33 87C33 48 65 26 114 26C165 26 194 48 198 88Z"/>
-<path id="D" d="M230 30H309C377 30 413 65 413 129C413 193 375 230 311 230H230ZM274 66V194H308C348 194 368 171 368 129C368 86 348 66 307 66Z"/>
-<path id="Xi" d="M440 30H598V66H440ZM453 111H585V147H453ZM440 194H598V230H440Z"/>
-<path id="V" d="M616 30H664L720 185L776 30H823L745 230H694Z"/>
-</g></svg>
-</h1>
-<a href="https://github.com/sdev-ch">Dépôt GitHub officiel de sdev.ch
-<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 14 14 2M3 2H14V13"/></svg></a>
-</main>
-<script>
-const group=document.querySelector('#threads')
-const motion=matchMedia('(prefers-reduced-motion: reduce)')
-const {sin,cos,PI}=Math
-let x=0,y=0,tx=0,ty=0,last=0,start=-10000
-const fibers=Array.from({length:72},(_,i)=>{
-  const path=document.createElementNS(group.namespaceURI,'path')
-  group.append(path)
-  return path
-})
-function aim(e){
-  tx=e.clientX/innerWidth-.5
-  ty=e.clientY/innerHeight-.5
-}
-addEventListener('pointermove',aim)
-addEventListener('pointerdown',e=>{aim(e);start=performance.now()})
-addEventListener('pointerup',e=>{if(e.pointerType==='touch')tx=ty=0})
-document.documentElement.addEventListener('pointerleave',()=>tx=ty=0)
-// Each closed filament winds around the same twisted elliptical ribbon.
-function draw(now){
-  if(!motion.matches)requestAnimationFrame(draw)
-  if(now && now-last<32)return
-  last=now
-  x+=(tx-x)*.09
-  y+=(ty-y)*.09
-  const time=now*.00032, pulse=Math.exp(-1*((now-start)/850)**2)
-  const tilt=-.24+x*.38+.04*sin(time)
-  const c=cos(tilt),s=sin(tilt)
-  group.setAttribute('transform','matrix('+[c,s,-s,c,0,0].join(' ')+')')
-  document.querySelector('h1').style.transform='translate('+x*12+'px,'+y*10+'px)'
-  fibers.forEach((path,i)=>{
-    const f=i/71-.5
-    let d=''
-    for(let j=0;j<128;j++){
-      const a=2*PI*j/128
-      const twist=3*a+time+f*1.65+2*y+pulse*3
-      const r=1+.065*sin(2*a-time)+.043*cos(5*a+time)+f*.39*cos(twist)
-      const u=440*r*cos(a)+f*95*sin(twist)*sin(a)
-      const v=260*r*sin(a)+f*75*sin(twist)*cos(a)
-      d+=(j?'L':'M')+u.toFixed(1)+' '+v.toFixed(1)
-    }
-    path.setAttribute('d',d+'Z')
-  })
-}
-motion.addEventListener('change',()=>{if(!motion.matches)requestAnimationFrame(draw)})
-draw(0)
-</script>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0;url=https://github.com/sdev-ch/sdev-ch.github.io">
+  <link rel="canonical" href="https://github.com/sdev-ch/sdev-ch.github.io">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SDΞV — Dépôt GitHub officiel</title>
+  <style>body{background:#060709;display:grid;place-items:center;min-height:100svh;margin:0;font:1rem system-ui}a{color:#faf7f0}</style>
+</head>
+<body><a href="https://github.com/sdev-ch/sdev-ch.github.io">Ouvrir le dépôt GitHub de SDΞV ↗</a></body>
 </html>
